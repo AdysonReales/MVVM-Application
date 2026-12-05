@@ -1,6 +1,9 @@
 package com.uilover.project290.ui.dashboard.components
 
 import androidx.compose.foundation.Image
+import androidx.compose.foundation.shape.CircleShape
+import androidx.compose.ui.draw.clip
+import androidx.compose.ui.layout.ContentScale
 import androidx.compose.foundation.layout.size
 import androidx.compose.ui.res.painterResource
 import com.gabriel.project290.R
@@ -36,7 +39,7 @@ fun DashboardTopBar(
             .statusBarsPadding()
             .padding(vertical = 12.dp)
     ){
-        Image(painter = painterResource(R.drawable.finance_mark), contentDescription = "Clear Finance logo", modifier = Modifier.align(Alignment.CenterStart).size(40.dp))
+        Image(painter = painterResource(R.drawable.profile_photo), contentDescription = "Profile photo", contentScale = ContentScale.Crop, modifier = Modifier.align(Alignment.CenterStart).size(48.dp).clip(CircleShape))
         Text(
             text = "CLEAR / FINANCE",
             style = MaterialTheme.typography.titleMedium,
@@ -48,3 +51,4 @@ fun DashboardTopBar(
         )
     }
 }
+
