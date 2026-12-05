@@ -64,7 +64,7 @@ object AddExpenseMockData {
         incomeCategories = listOf(
             IncomeCategory("salary", "Salary", Icons.Default.AttachMoney,CategorySalaryBg, CategorySalaryIcon ),
             IncomeCategory("business", "Business", Icons.Default.Store, CategoryBusinessBg, CategoryBusinessIcon),
-            IncomeCategory("invest", "Invent", Icons.Default.TrendingUp, CategoryInvestBg,CategoryInvestIcon),
+            IncomeCategory("invest", "Invest", Icons.Default.TrendingUp, CategoryInvestBg,CategoryInvestIcon),
             IncomeCategory("income_other", "Other", Icons.Default.CreditCard, CategoryIncomeOtherBg, CategoryIncomeOtherIcon),
         ),
     recentToday = listOf (

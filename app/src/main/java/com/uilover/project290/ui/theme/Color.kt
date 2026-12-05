@@ -37,7 +37,7 @@ val CategoryUtilityIcon = Color(0xFFEA580C)
 val CategoryOtherBg = Color(0xFFF0F2f5)
 val CategoryOtherIcon = Color(0xFF64748B)
 
-val CategorySalaryBg = Color(0xFF64748B)
+val CategorySalaryBg = Color(0xFFE2E8F0)
 val CategorySalaryIcon = Color(0xFF64748B)
 val CategoryBusinessBg = Color(0xFFCCF871)
 val CategoryBusinessIcon = Color(0xFF0F766E)

@@ -17,6 +17,7 @@ fun formatSignedTransactionAmount(amount: Double, type: TransactionType): String
     }
 }
 fun formatChangeAmount(amount: Double): String {
-    val formatted = currencyFormat.format(amount)
-    return "${formatted.replaceFirst("$", "+$")} this month"
+    val formatted = currencyFormat.format(kotlin.math.abs(amount))
+    val sign = if (amount < 0) "-" else "+"
+    return "$sign$formatted this month"
 }
